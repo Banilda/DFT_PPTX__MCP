@@ -3,7 +3,7 @@
 Подключение к агентам и ChatGPT: [docs/MCP-SETUP.md](docs/MCP-SETUP.md).
 Шрифты CB Stem и инструкция по установке: [assets/fonts/CB_Stem/README.md](assets/fonts/CB_Stem/README.md).
 
-Дизайн-система: [HTML-каталог](output/design-system/index.html). Готовность к распространению: [release checklist](docs/RELEASE-CHECKLIST.md).
+Дизайн-система: [HTML-каталог](docs/design-system/index.html) и [библиотека иконок](docs/design-system/icons.html). Готовность к распространению: [release checklist](docs/RELEASE-CHECKLIST.md).
 
 ## Live PowerPoint MCP
 

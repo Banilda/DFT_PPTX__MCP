@@ -1,0 +1,1791 @@
+{
+  "version": 2,
+  "grid": {
+    "columns": 12,
+    "margin_columns": 0,
+    "gap_units": 1
+  },
+  "tokens": {
+    "typography": {
+      "allowed_text_sizes_pt": [
+        10,
+        12,
+        14,
+        18,
+        24,
+        28
+      ],
+      "caption": {
+        "font": "CB_Stem Light",
+        "size_pt": 10
+      },
+      "body": {
+        "font": "CB_Stem Light",
+        "size_pt": 12
+      },
+      "emphasis": {
+        "font": "CB_Stem Medium",
+        "size_pt": 14
+      },
+      "card_title": {
+        "font": "CB_Stem Medium",
+        "size_pt": 18
+      },
+      "section_title": {
+        "font": "CB_Stem Medium",
+        "size_pt": 24
+      },
+      "slide_title": {
+        "font": "CB_Stem Medium",
+        "size_pt": 28,
+        "heading_only": true
+      }
+    },
+    "shape": {
+      "card_radius_pt": 12,
+      "gap_pt": 12,
+      "card_padding_pt": 18
+    },
+    "colors": {
+      "text": "#20262C",
+      "accent": "#007EA6",
+      "chart": "#0088BB",
+      "surface": "#F1F3F4",
+      "muted": "#68737C",
+      "highlight": "#FFBB44"
+    },
+    "chart": {
+      "object": "native PowerPoint Chart",
+      "editable_data": true,
+      "header_rule": "Title and legend use a separate header zone; plot area starts below it",
+      "variants": {
+        "line": {
+          "use_for": "time series and trends",
+          "max_series": 4,
+          "markers": "show only when individual observations matter",
+          "baseline": "do not force zero unless the metric requires it"
+        },
+        "pie_donut": {
+          "use_for": "part-to-whole with one series",
+          "max_slices": 5,
+          "preferred": "donut",
+          "labels": "direct labels; legend only when labels do not fit"
+        },
+        "horizontal_bar": {
+          "use_for": "ranking and long category names",
+          "max_categories": 8,
+          "order": "descending unless the domain has a natural order",
+          "labels": "values at bar ends"
+        },
+        "stacked_100": {
+          "use_for": "part-to-whole distribution across one or more categories",
+          "object": "native PowerPoint 100% stacked bar chart",
+          "max_segments": 5,
+          "labels": "percent values inside segments; category labels below the bar",
+          "rule": "never emulate the segmented bar with independent shapes"
+        }
+      }
+    },
+    "table": {
+      "object": "native PowerPoint Table",
+      "header_size_pt": 14,
+      "body_size_pt": 12,
+      "caption_size_pt": 10,
+      "row_height": "hug content; equalize only within the same semantic row",
+      "column_width": "fixed for metrics; fill for descriptions",
+      "overflow": "continue on a new slide; never shrink body below 12 pt",
+      "alignment": "text left; numbers right; short statuses centered",
+      "default_variant": "neutral",
+      "variants": {
+        "neutral": {
+          "header": "surface gray with dark text",
+          "body": "white rows",
+          "border": "1 px light gray cell borders",
+          "use_for": "default analytical and reference tables"
+        },
+        "accent": {
+          "header": "accent blue with white text",
+          "body": "white rows",
+          "border": "1 px light gray cell borders",
+          "use_for": "tables whose header needs additional emphasis"
+        },
+        "zebra": {
+          "header": "surface gray with dark text",
+          "body": "alternating white and surface-gray rows",
+          "border": "optional; keep only when the table is dense",
+          "use_for": "long tables where row tracking matters"
+        }
+      }
+    },
+    "icons": {
+      "source": "guideline slides 35–38",
+      "powerpoint_object": "editable grouped vector shapes copied from the guideline",
+      "web_preview_format": "cropped PNG atlas; preview only",
+      "style": "outline or simple filled; never mix styles in one composition",
+      "sizes_pt": [
+        14,
+        18,
+        24,
+        28
+      ],
+      "default_size_pt": 18,
+      "color": "single token color; preserve brand marks unchanged",
+      "placement": "fixed square container aligned to the text baseline or card padding",
+      "rules": [
+        "reuse an approved guideline icon before drawing a new one",
+        "preserve the icon aspect ratio",
+        "use one icon style and one optical size in the same row",
+        "icons support meaning; they do not replace a text label"
+      ]
+    }
+  },
+  "data_components": [
+    {
+      "id": "line-chart",
+      "name": "Линейный график",
+      "purpose": "Динамика показателя во времени; до четырёх рядов.",
+      "href": "#component-line-chart"
+    },
+    {
+      "id": "pie-chart",
+      "name": "Круговая / кольцевая диаграмма",
+      "purpose": "Структура одного целого; не более пяти сегментов.",
+      "href": "#component-pie-chart"
+    },
+    {
+      "id": "horizontal-bar",
+      "name": "Горизонтальный bar chart",
+      "purpose": "Рейтинг и категории с длинными названиями.",
+      "href": "#component-horizontal-bar"
+    },
+    {
+      "id": "table-system",
+      "name": "Таблица",
+      "purpose": "Нативная таблица с hug-строками и fill-колонками.",
+      "href": "#component-table-system"
+    },
+    {
+      "id": "icon-system",
+      "name": "Иконки",
+      "purpose": "Редактируемые векторные группы из гайдлайна, привязанные к токенам.",
+      "href": "#component-icon-system"
+    }
+  ],
+  "icon_library": {
+    "href": "icons.html",
+    "manifest": "icon-library.json",
+    "icon_count": 593,
+    "categories": [
+      "аэропорт",
+      "безопасность",
+      "время",
+      "действия",
+      "инфраструктура",
+      "люди",
+      "медиа",
+      "навигация",
+      "наука",
+      "окружающий мир",
+      "потребительские товары",
+      "производство",
+      "прочее",
+      "ресурсы",
+      "сельское хозяйство",
+      "строительство",
+      "телеком",
+      "транспорт",
+      "экономика",
+      "энергетика"
+    ],
+    "search_tool": "search_icon_library",
+    "insert_tool": "insert_guideline_icon"
+  },
+  "components": [
+    {
+      "id": "kpi",
+      "version": 1,
+      "category": "data",
+      "purpose": "Highlight one quantitative fact",
+      "semantic_roles": [
+        "metric",
+        "evidence"
+      ],
+      "select_when": [
+        "A number is central to the argument"
+      ],
+      "avoid_when": [],
+      "payload_model": "KPIData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 2,
+        "max_columns": 6,
+        "preferred_columns": 3,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "more than 4 KPI cards",
+        "action": "start another KPI row or slide",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [
+        "chart",
+        "conclusion"
+      ],
+      "renderer": "render_kpi",
+      "href": "#component-kpi",
+      "render_status": "generic"
+    },
+    {
+      "id": "thesis",
+      "version": 1,
+      "category": "text",
+      "purpose": "State a main thought with supporting copy",
+      "semantic_roles": [
+        "thesis",
+        "definition"
+      ],
+      "select_when": [
+        "The slide needs a definition or governing statement"
+      ],
+      "avoid_when": [],
+      "payload_model": "TextData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 4,
+        "max_columns": 12,
+        "preferred_columns": 8,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "body exceeds 500 characters",
+        "action": "separate thesis from evidence",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_thesis",
+      "href": "#component-thesis",
+      "render_status": "generic"
+    },
+    {
+      "id": "list",
+      "version": 1,
+      "category": "text",
+      "purpose": "Present parallel short items",
+      "semantic_roles": [
+        "arguments",
+        "features"
+      ],
+      "select_when": [
+        "Items are peers and order matters or can be numbered"
+      ],
+      "avoid_when": [],
+      "payload_model": "ListData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 4,
+        "max_columns": 12,
+        "preferred_columns": 6,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "continue",
+        "threshold": "more than 6 items",
+        "action": "continue on the next slide",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_list",
+      "href": "#component-list",
+      "render_status": "generic"
+    },
+    {
+      "id": "image",
+      "version": 1,
+      "category": "media",
+      "purpose": "Show a photo, screenshot or illustration",
+      "semantic_roles": [
+        "visual_evidence"
+      ],
+      "select_when": [
+        "A real visual improves comprehension"
+      ],
+      "avoid_when": [],
+      "payload_model": "ImageData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 4,
+        "max_columns": 12,
+        "preferred_columns": 7,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "crop",
+        "threshold": "aspect ratio differs",
+        "action": "crop with cover or letterbox with contain",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_image",
+      "href": "#component-image",
+      "render_status": "generic"
+    },
+    {
+      "id": "chart",
+      "version": 1,
+      "category": "data",
+      "purpose": "Encode a quantitative pattern",
+      "semantic_roles": [
+        "trend",
+        "comparison",
+        "distribution"
+      ],
+      "select_when": [
+        "The message depends on relationships between numbers"
+      ],
+      "avoid_when": [],
+      "payload_model": "ChartData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 5,
+        "max_columns": 12,
+        "preferred_columns": 7,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "more than 12 categories",
+        "action": "filter or continue the chart",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_chart",
+      "href": "#component-chart",
+      "render_status": "specialized"
+    },
+    {
+      "id": "country_set",
+      "version": 1,
+      "category": "data",
+      "purpose": "Show a set of jurisdictions",
+      "semantic_roles": [
+        "geography",
+        "coverage"
+      ],
+      "select_when": [
+        "Countries are evidence, not a geographic metric"
+      ],
+      "avoid_when": [],
+      "payload_model": "CountrySetData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 3,
+        "max_columns": 12,
+        "preferred_columns": 5,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "wrap",
+        "threshold": "more than one row",
+        "action": "wrap chips; group by region after 18",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_country_set",
+      "href": "#component-country_set",
+      "render_status": "planned"
+    },
+    {
+      "id": "process",
+      "version": 1,
+      "category": "relationship",
+      "purpose": "Show ordered stages",
+      "semantic_roles": [
+        "process",
+        "sequence"
+      ],
+      "select_when": [
+        "Order and transition are meaningful"
+      ],
+      "avoid_when": [],
+      "payload_model": "ProcessData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 6,
+        "max_columns": 12,
+        "preferred_columns": 12,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "more than 6 steps",
+        "action": "continue the process on a new slide",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_process",
+      "href": "#component-process",
+      "render_status": "planned"
+    },
+    {
+      "id": "hierarchy",
+      "version": 1,
+      "category": "relationship",
+      "purpose": "Show parent-child structure",
+      "semantic_roles": [
+        "taxonomy",
+        "decomposition"
+      ],
+      "select_when": [
+        "Elements have explicit ownership or nesting"
+      ],
+      "avoid_when": [],
+      "payload_model": "HierarchyData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 6,
+        "max_columns": 12,
+        "preferred_columns": 12,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "depth exceeds 3",
+        "action": "create a drill-down slide",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_hierarchy",
+      "href": "#component-hierarchy",
+      "render_status": "planned"
+    },
+    {
+      "id": "comparison",
+      "version": 1,
+      "category": "data",
+      "purpose": "Compare 2–3 alternatives",
+      "semantic_roles": [
+        "comparison",
+        "decision"
+      ],
+      "select_when": [
+        "Alternatives share the same evaluation dimensions"
+      ],
+      "avoid_when": [],
+      "payload_model": "ComparisonData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 6,
+        "max_columns": 12,
+        "preferred_columns": 12,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "more than 3 alternatives",
+        "action": "use multiple comparison slides",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_comparison",
+      "href": "#component-comparison",
+      "render_status": "planned"
+    },
+    {
+      "id": "table",
+      "version": 1,
+      "category": "data",
+      "purpose": "Show exact values across dimensions",
+      "semantic_roles": [
+        "details",
+        "lookup"
+      ],
+      "select_when": [
+        "Exact lookup matters more than a visual trend"
+      ],
+      "avoid_when": [],
+      "payload_model": "TableData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 8,
+        "max_columns": 12,
+        "preferred_columns": 12,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "continue",
+        "threshold": "more than 8 rows",
+        "action": "repeat header on next slide",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_table",
+      "href": "#component-table",
+      "render_status": "planned"
+    },
+    {
+      "id": "timeline",
+      "version": 1,
+      "category": "relationship",
+      "purpose": "Show dated milestones",
+      "semantic_roles": [
+        "time",
+        "roadmap"
+      ],
+      "select_when": [
+        "Dates and chronology are essential"
+      ],
+      "avoid_when": [],
+      "payload_model": "TimelineData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 8,
+        "max_columns": 12,
+        "preferred_columns": 12,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "continue",
+        "threshold": "more than 6 milestones",
+        "action": "continue as a second segment",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_timeline",
+      "href": "#component-timeline",
+      "render_status": "planned"
+    },
+    {
+      "id": "matrix",
+      "version": 1,
+      "category": "relationship",
+      "purpose": "Position items on two axes",
+      "semantic_roles": [
+        "prioritization",
+        "portfolio"
+      ],
+      "select_when": [
+        "Two independent dimensions drive the conclusion"
+      ],
+      "avoid_when": [],
+      "payload_model": "MatrixData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 8,
+        "max_columns": 12,
+        "preferred_columns": 12,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "more than 12 items",
+        "action": "show labels in a linked legend",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_matrix",
+      "href": "#component-matrix",
+      "render_status": "planned"
+    },
+    {
+      "id": "quote",
+      "version": 1,
+      "category": "text",
+      "purpose": "Feature an attributed statement",
+      "semantic_roles": [
+        "expert_voice"
+      ],
+      "select_when": [
+        "Authority or voice is part of the evidence"
+      ],
+      "avoid_when": [],
+      "payload_model": "QuoteData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 5,
+        "max_columns": 12,
+        "preferred_columns": 8,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "reject",
+        "threshold": "quote exceeds 420 characters",
+        "action": "shorten the quote editorially",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_quote",
+      "href": "#component-quote",
+      "render_status": "planned"
+    },
+    {
+      "id": "status",
+      "version": 1,
+      "category": "navigation",
+      "purpose": "Show state and optional progress",
+      "semantic_roles": [
+        "status",
+        "progress"
+      ],
+      "select_when": [
+        "The audience needs current state, not explanation"
+      ],
+      "avoid_when": [],
+      "payload_model": "StatusData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 2,
+        "max_columns": 6,
+        "preferred_columns": 4,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "wrap",
+        "threshold": "more than 4 statuses",
+        "action": "wrap into another row",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_status",
+      "href": "#component-status",
+      "render_status": "planned"
+    },
+    {
+      "id": "map",
+      "version": 1,
+      "category": "data",
+      "purpose": "Locate geographic markers",
+      "semantic_roles": [
+        "geography",
+        "distribution"
+      ],
+      "select_when": [
+        "Spatial location is meaningful"
+      ],
+      "avoid_when": [],
+      "payload_model": "MapData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 6,
+        "max_columns": 12,
+        "preferred_columns": 8,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "labels overlap or markers exceed 24",
+        "action": "number markers and move labels to a legend",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_map",
+      "href": "#component-map",
+      "render_status": "planned"
+    },
+    {
+      "id": "logo_set",
+      "version": 1,
+      "category": "media",
+      "purpose": "Show partners or participants",
+      "semantic_roles": [
+        "partners",
+        "ecosystem"
+      ],
+      "select_when": [
+        "Organization identity matters more than text"
+      ],
+      "avoid_when": [],
+      "payload_model": "LogoSetData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 4,
+        "max_columns": 12,
+        "preferred_columns": 6,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "continue",
+        "threshold": "more than 12 logos",
+        "action": "continue the equal-cell grid",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_logo_set",
+      "href": "#component-logo_set",
+      "render_status": "planned"
+    },
+    {
+      "id": "news_item",
+      "version": 1,
+      "category": "text",
+      "purpose": "Present a lead, regular or brief news item",
+      "semantic_roles": [
+        "news",
+        "event"
+      ],
+      "select_when": [
+        "The source material is an editorial news item"
+      ],
+      "avoid_when": [],
+      "payload_model": "NewsItemData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 3,
+        "max_columns": 12,
+        "preferred_columns": 6,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "summary exceeds 700 characters",
+        "action": "edit the summary or continue the article",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_news_item",
+      "href": "#component-news_item",
+      "render_status": "planned"
+    },
+    {
+      "id": "expert_comment",
+      "version": 1,
+      "category": "text",
+      "purpose": "Show attributed commentary with an avatar or logo",
+      "semantic_roles": [
+        "comment",
+        "expert_voice"
+      ],
+      "select_when": [
+        "A person or organization interprets the facts"
+      ],
+      "avoid_when": [],
+      "payload_model": "ExpertCommentData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 5,
+        "max_columns": 12,
+        "preferred_columns": 8,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "reject",
+        "threshold": "comment exceeds 650 characters",
+        "action": "edit the comment before layout",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_expert_comment",
+      "href": "#component-expert_comment",
+      "render_status": "planned"
+    },
+    {
+      "id": "source_qr",
+      "version": 1,
+      "category": "navigation",
+      "purpose": "Attach a source, date, link and optional QR",
+      "semantic_roles": [
+        "source",
+        "reference"
+      ],
+      "select_when": [
+        "The audience may open the original publication"
+      ],
+      "avoid_when": [],
+      "payload_model": "SourceQRData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 2,
+        "max_columns": 4,
+        "preferred_columns": 3,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "reject",
+        "threshold": "more than one source",
+        "action": "use a source list",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_source_qr",
+      "href": "#component-source_qr",
+      "render_status": "planned"
+    },
+    {
+      "id": "callout",
+      "version": 1,
+      "category": "text",
+      "purpose": "Emphasize context without creating another card",
+      "semantic_roles": [
+        "context",
+        "important_info"
+      ],
+      "select_when": [
+        "A short contextual note needs visual priority"
+      ],
+      "avoid_when": [],
+      "payload_model": "CalloutData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 3,
+        "max_columns": 12,
+        "preferred_columns": 5,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "text exceeds 320 characters",
+        "action": "move details into body copy",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_callout",
+      "href": "#component-callout",
+      "render_status": "generic"
+    },
+    {
+      "id": "icon_card",
+      "version": 1,
+      "category": "text",
+      "purpose": "Pair a short explanation with an approved icon",
+      "semantic_roles": [
+        "feature",
+        "category"
+      ],
+      "select_when": [
+        "An icon improves scanning and is not decorative"
+      ],
+      "avoid_when": [],
+      "payload_model": "IconCardData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 3,
+        "max_columns": 6,
+        "preferred_columns": 4,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "body exceeds 320 characters",
+        "action": "use a thesis component",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_icon_card",
+      "href": "#component-icon_card",
+      "render_status": "planned"
+    },
+    {
+      "id": "navigation",
+      "version": 1,
+      "category": "navigation",
+      "purpose": "Show tabs, stages or an active section",
+      "semantic_roles": [
+        "navigation",
+        "stage"
+      ],
+      "select_when": [
+        "The audience needs orientation within a sequence"
+      ],
+      "avoid_when": [],
+      "payload_model": "NavigationData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 4,
+        "max_columns": 12,
+        "preferred_columns": 8,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "wrap",
+        "threshold": "more than 8 items",
+        "action": "use a contents slide",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_navigation",
+      "href": "#component-navigation",
+      "render_status": "planned"
+    },
+    {
+      "id": "insight_exhibit",
+      "version": 1,
+      "category": "data",
+      "purpose": "Bind an answer-first headline, exhibit and management implication",
+      "semantic_roles": [
+        "insight",
+        "implication"
+      ],
+      "select_when": [
+        "The slide must answer a business question and show evidence"
+      ],
+      "avoid_when": [],
+      "payload_model": "InsightExhibitData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 8,
+        "max_columns": 12,
+        "preferred_columns": 12,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "evidence or implication exceeds its limit",
+        "action": "move supporting detail to an appendix",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_insight_exhibit",
+      "href": "#component-insight_exhibit",
+      "render_status": "planned"
+    },
+    {
+      "id": "ranked_bar",
+      "version": 1,
+      "category": "data",
+      "purpose": "Rank categories and emphasize one or two values",
+      "semantic_roles": [
+        "ranking",
+        "comparison"
+      ],
+      "select_when": [
+        "Relative order is the main message"
+      ],
+      "avoid_when": [],
+      "payload_model": "RankedBarData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 6,
+        "max_columns": 12,
+        "preferred_columns": 8,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "more than 15 categories",
+        "action": "show top categories and move the remainder to a table",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_ranked_bar",
+      "href": "#component-ranked_bar",
+      "render_status": "planned"
+    },
+    {
+      "id": "waterfall",
+      "version": 1,
+      "category": "data",
+      "purpose": "Explain how positive and negative drivers bridge two totals",
+      "semantic_roles": [
+        "decomposition",
+        "bridge"
+      ],
+      "select_when": [
+        "The audience needs to understand change from start to end"
+      ],
+      "avoid_when": [],
+      "payload_model": "WaterfallData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 7,
+        "max_columns": 12,
+        "preferred_columns": 9,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "more than 8 drivers",
+        "action": "group minor drivers into Other",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_waterfall",
+      "href": "#component-waterfall",
+      "render_status": "planned"
+    },
+    {
+      "id": "survey_distribution",
+      "version": 1,
+      "category": "data",
+      "purpose": "Show a 100% response distribution across questions or groups",
+      "semantic_roles": [
+        "survey",
+        "sentiment"
+      ],
+      "select_when": [
+        "Responses form an ordered or diverging percentage distribution"
+      ],
+      "avoid_when": [],
+      "payload_model": "SurveyDistributionData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 7,
+        "max_columns": 12,
+        "preferred_columns": 10,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "more than 10 rows",
+        "action": "continue with the same legend on another slide",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_survey_distribution",
+      "href": "#component-survey_distribution",
+      "render_status": "planned"
+    },
+    {
+      "id": "small_multiples",
+      "version": 1,
+      "category": "data",
+      "purpose": "Compare the same measure across several panels",
+      "semantic_roles": [
+        "comparison",
+        "trend"
+      ],
+      "select_when": [
+        "Repeated charts reveal variation across segments"
+      ],
+      "avoid_when": [],
+      "payload_model": "SmallMultiplesData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 8,
+        "max_columns": 12,
+        "preferred_columns": 12,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "more than 6 panels",
+        "action": "continue panels using the same scale",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_small_multiples",
+      "href": "#component-small_multiples",
+      "render_status": "planned"
+    },
+    {
+      "id": "scenario_range",
+      "version": 1,
+      "category": "data",
+      "purpose": "Compare low, base and high scenarios",
+      "semantic_roles": [
+        "forecast",
+        "uncertainty"
+      ],
+      "select_when": [
+        "The future outcome is uncertain and a single forecast would mislead"
+      ],
+      "avoid_when": [],
+      "payload_model": "ScenarioRangeData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 6,
+        "max_columns": 12,
+        "preferred_columns": 9,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "reject",
+        "threshold": "more than 5 scenarios",
+        "action": "merge scenarios or use a dedicated model table",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_scenario_range",
+      "href": "#component-scenario_range",
+      "render_status": "planned"
+    },
+    {
+      "id": "action_agenda",
+      "version": 1,
+      "category": "relationship",
+      "purpose": "Translate findings into owned and timed actions",
+      "semantic_roles": [
+        "actions",
+        "recommendations"
+      ],
+      "select_when": [
+        "The slide must tell leaders what to do next"
+      ],
+      "avoid_when": [],
+      "payload_model": "ActionAgendaData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 8,
+        "max_columns": 12,
+        "preferred_columns": 12,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "continue",
+        "threshold": "more than 6 actions",
+        "action": "continue the agenda on another slide",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_action_agenda",
+      "href": "#component-action_agenda",
+      "render_status": "planned"
+    },
+    {
+      "id": "executive_summary",
+      "version": 1,
+      "category": "text",
+      "purpose": "Summarize 2–4 answer-first findings and decisions",
+      "semantic_roles": [
+        "summary",
+        "decisions"
+      ],
+      "select_when": [
+        "Senior readers need the complete story in one slide"
+      ],
+      "avoid_when": [],
+      "payload_model": "ExecutiveSummaryData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 8,
+        "max_columns": 12,
+        "preferred_columns": 12,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "reject",
+        "threshold": "more than 4 findings",
+        "action": "prioritize or create a second summary slide",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_executive_summary",
+      "href": "#component-executive_summary",
+      "render_status": "planned"
+    },
+    {
+      "id": "heatmap",
+      "version": 1,
+      "category": "data",
+      "purpose": "Reveal concentration and patterns across two categorical dimensions",
+      "semantic_roles": [
+        "pattern",
+        "portfolio"
+      ],
+      "select_when": [
+        "Color intensity is more important than exact lookup"
+      ],
+      "avoid_when": [],
+      "payload_model": "HeatmapData",
+      "layout": {
+        "width": "fill",
+        "height": "hug",
+        "min_columns": 8,
+        "max_columns": 12,
+        "preferred_columns": 12,
+        "can_share_row": true
+      },
+      "overflow": {
+        "strategy": "split",
+        "threshold": "matrix exceeds 12 × 10",
+        "action": "filter or divide the matrix",
+        "never": "Never reduce font size automatically."
+      },
+      "compatible_with": [],
+      "renderer": "render_heatmap",
+      "href": "#component-heatmap",
+      "render_status": "planned"
+    }
+  ],
+  "compositions": [
+    {
+      "id": "media-two-fill",
+      "name": "Фиксированное медиа + две колонки",
+      "purpose": "Узкое изображение фиксированной ширины и два равных текстовых блока",
+      "rows": [
+        {
+          "slots": [
+            {
+              "id": "media",
+              "span": 4,
+              "width": "fixed",
+              "height": "fill",
+              "fixed_width_pt": 220.0,
+              "compatible_components": [
+                "image"
+              ]
+            },
+            {
+              "id": "detail-1",
+              "span": 4,
+              "width": "fill",
+              "height": "fill",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            },
+            {
+              "id": "detail-2",
+              "span": 4,
+              "width": "fill",
+              "height": "fill",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            }
+          ],
+          "equal_height": true
+        }
+      ],
+      "adaptive_rule": "Media stays 220 pt; remaining width is shared equally by the two fill slots",
+      "href": "#composition-media-two-fill"
+    },
+    {
+      "id": "two-columns",
+      "name": "Две колонки",
+      "purpose": "Два равноправных смысловых блока",
+      "rows": [
+        {
+          "slots": [
+            {
+              "id": "left",
+              "span": 6,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            },
+            {
+              "id": "right",
+              "span": 6,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            }
+          ],
+          "equal_height": true
+        }
+      ],
+      "adaptive_rule": "2 items → 6+6; one item → 12",
+      "href": "#composition-two-columns"
+    },
+    {
+      "id": "three-columns",
+      "name": "Три колонки",
+      "purpose": "Три параллельных категории или карточки",
+      "rows": [
+        {
+          "slots": [
+            {
+              "id": "item-1",
+              "span": 4,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            },
+            {
+              "id": "item-2",
+              "span": 4,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            },
+            {
+              "id": "item-3",
+              "span": 4,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            }
+          ],
+          "equal_height": true
+        }
+      ],
+      "adaptive_rule": "3 items → 4+4+4; 4 items → use four-columns",
+      "href": "#composition-three-columns"
+    },
+    {
+      "id": "four-columns",
+      "name": "Четыре колонки",
+      "purpose": "Четыре коротких параллельных блока",
+      "rows": [
+        {
+          "slots": [
+            {
+              "id": "item-1",
+              "span": 3,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            },
+            {
+              "id": "item-2",
+              "span": 3,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            },
+            {
+              "id": "item-3",
+              "span": 3,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            },
+            {
+              "id": "item-4",
+              "span": 3,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            }
+          ],
+          "equal_height": true
+        }
+      ],
+      "adaptive_rule": "4 items → 3+3+3+3; longer copy → 2×2 bento",
+      "href": "#composition-four-columns"
+    },
+    {
+      "id": "horizontal-three",
+      "name": "Три горизонтальных блока",
+      "purpose": "Последовательность или три развёрнутых тезиса",
+      "rows": [
+        {
+          "slots": [
+            {
+              "id": "item-1",
+              "span": 12,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            }
+          ],
+          "equal_height": false
+        },
+        {
+          "slots": [
+            {
+              "id": "item-2",
+              "span": 12,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            }
+          ],
+          "equal_height": false
+        },
+        {
+          "slots": [
+            {
+              "id": "item-3",
+              "span": 12,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            }
+          ],
+          "equal_height": false
+        }
+      ],
+      "adaptive_rule": "Rows hug content; overflow continues on the next slide",
+      "href": "#composition-horizontal-three"
+    },
+    {
+      "id": "horizontal-four",
+      "name": "Четыре горизонтальных блока",
+      "purpose": "Четыре коротких этапа или статуса",
+      "rows": [
+        {
+          "slots": [
+            {
+              "id": "item-1",
+              "span": 12,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            }
+          ],
+          "equal_height": false
+        },
+        {
+          "slots": [
+            {
+              "id": "item-2",
+              "span": 12,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            }
+          ],
+          "equal_height": false
+        },
+        {
+          "slots": [
+            {
+              "id": "item-3",
+              "span": 12,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            }
+          ],
+          "equal_height": false
+        },
+        {
+          "slots": [
+            {
+              "id": "item-4",
+              "span": 12,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            }
+          ],
+          "equal_height": false
+        }
+      ],
+      "adaptive_rule": "Rows hug content; if total height exceeds frame, split 2+2",
+      "href": "#composition-horizontal-four"
+    },
+    {
+      "id": "comparison",
+      "name": "Сравнение двух",
+      "purpose": "Сопоставление двух альтернатив по одинаковым критериям",
+      "rows": [
+        {
+          "slots": [
+            {
+              "id": "option-a",
+              "span": 6,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "comparison",
+                "list"
+              ]
+            },
+            {
+              "id": "option-b",
+              "span": 6,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "comparison",
+                "list"
+              ]
+            }
+          ],
+          "equal_height": true
+        }
+      ],
+      "adaptive_rule": "Always equal width and height; shared conclusion spans 12 below when needed",
+      "href": "#composition-comparison"
+    },
+    {
+      "id": "pros-cons",
+      "name": "Плюсы и минусы",
+      "purpose": "Аргументы за и против",
+      "rows": [
+        {
+          "slots": [
+            {
+              "id": "pros",
+              "span": 6,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "list"
+              ]
+            },
+            {
+              "id": "cons",
+              "span": 6,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "list"
+              ]
+            }
+          ],
+          "equal_height": true
+        }
+      ],
+      "adaptive_rule": "Balance visual weight, not item count; continue excess arguments",
+      "href": "#composition-pros-cons"
+    },
+    {
+      "id": "bento",
+      "name": "Bento",
+      "purpose": "Один главный и несколько поддерживающих блоков",
+      "rows": [
+        {
+          "slots": [
+            {
+              "id": "hero",
+              "span": 8,
+              "width": "fill",
+              "height": "fill",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            },
+            {
+              "id": "support-1",
+              "span": 4,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            }
+          ],
+          "equal_height": false
+        },
+        {
+          "slots": [
+            {
+              "id": "hero-continuation",
+              "span": 8,
+              "width": "fill",
+              "height": "fill",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            },
+            {
+              "id": "support-2",
+              "span": 4,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": []
+            }
+          ],
+          "equal_height": false
+        }
+      ],
+      "adaptive_rule": "Hero owns 8 columns; support cards hug content; merge hero rows visually",
+      "href": "#composition-bento"
+    },
+    {
+      "id": "hero-exhibit",
+      "name": "Главный вывод + доказательство",
+      "purpose": "Answer-first заголовок, exhibit и управленческий вывод",
+      "rows": [
+        {
+          "slots": [
+            {
+              "id": "exhibit",
+              "span": 8,
+              "width": "fill",
+              "height": "fill",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "chart",
+                "table",
+                "image"
+              ]
+            },
+            {
+              "id": "implication",
+              "span": 4,
+              "width": "fill",
+              "height": "fill",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "thesis",
+                "callout"
+              ]
+            }
+          ],
+          "equal_height": true
+        }
+      ],
+      "adaptive_rule": "Exhibit fills available height; implication hugs text inside the filled column",
+      "href": "#composition-hero-exhibit"
+    },
+    {
+      "id": "kpi-grid",
+      "name": "Сетка KPI",
+      "purpose": "2–4 ключевых показателя",
+      "rows": [
+        {
+          "slots": [
+            {
+              "id": "kpi-1",
+              "span": 3,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "kpi"
+              ]
+            },
+            {
+              "id": "kpi-2",
+              "span": 3,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "kpi"
+              ]
+            },
+            {
+              "id": "kpi-3",
+              "span": 3,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "kpi"
+              ]
+            },
+            {
+              "id": "kpi-4",
+              "span": 3,
+              "width": "fill",
+              "height": "hug",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "kpi"
+              ]
+            }
+          ],
+          "equal_height": true
+        }
+      ],
+      "adaptive_rule": "2 → 6 columns each; 3 → 4 each; 4 → 3 each; more → next row or slide",
+      "href": "#composition-kpi-grid"
+    },
+    {
+      "id": "status-bento",
+      "name": "KPI-бенто со статусами",
+      "purpose": "Доминирующий KPI слева и три компактных статуса справа",
+      "rows": [
+        {
+          "slots": [
+            {
+              "id": "hero",
+              "span": 7,
+              "width": "fill",
+              "height": "fill",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "kpi"
+              ]
+            },
+            {
+              "id": "status-1",
+              "span": 5,
+              "width": "fill",
+              "height": "fill",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "status"
+              ]
+            }
+          ],
+          "equal_height": false
+        },
+        {
+          "slots": [
+            {
+              "id": "hero-continuation-1",
+              "span": 7,
+              "width": "fill",
+              "height": "fill",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "kpi"
+              ]
+            },
+            {
+              "id": "status-2",
+              "span": 5,
+              "width": "fill",
+              "height": "fill",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "status"
+              ]
+            }
+          ],
+          "equal_height": false
+        },
+        {
+          "slots": [
+            {
+              "id": "hero-continuation-2",
+              "span": 7,
+              "width": "fill",
+              "height": "fill",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "kpi"
+              ]
+            },
+            {
+              "id": "status-3",
+              "span": 5,
+              "width": "fill",
+              "height": "fill",
+              "fixed_width_pt": null,
+              "compatible_components": [
+                "status"
+              ]
+            }
+          ],
+          "equal_height": false
+        }
+      ],
+      "adaptive_rule": "Hero spans all three rows; right-side status cards share equal width and height; 1–2 statuses expand, 4+ continue on another slide",
+      "href": "#composition-status-bento"
+    }
+  ]
+}
